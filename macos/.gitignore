@@ -1,0 +1,23 @@
+# macOS and Xcode local state
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.dSYM/
+
+# Local credentials and runtime content
+.env
+.env.*
+!.env.example
+*.local.xcconfig
+motion-desk-store.json
+ImportedAssets/
+
+# Private local HTTPS identities
+*.p12
+*.pfx
+*.pem
+*.key
